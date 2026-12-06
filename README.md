@@ -28,7 +28,7 @@ fork该项目，并填写对应参数，再push一次代码即可（随便改点
 > - 设置CDN证书：https://next.api.aliyun.com/document/Cdn/2018-05-10/SetCdnDomainSSLCertificate
 
 ---
-最后更新: 2026-11-29 09:45:58
+最后更新: 2026-12-06 09:48:26
 
 ## 官网 CDN 证书
 
